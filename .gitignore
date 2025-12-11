@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# TensorFlow/Keras
+*.h5
+*.pb
+*.ckpt
+*.tflite
+edge_model_temp.h5
+
+# Data files
+*.csv
+*.json
+*.txt
+ML_Data/
+data/
+datasets/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+*.apk
+*.ap_
+*.dex
+.gradle/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Temporary files
+*.tmp
+temp/
