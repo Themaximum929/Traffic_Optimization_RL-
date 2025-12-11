@@ -12,11 +12,11 @@ dist/
 build/
 
 # TensorFlow/Keras
-*.h5
+# *.h5  # Allow .h5 files for model
 *.pb
 *.ckpt
-*.tflite
-edge_model_temp.h5
+# *.tflite  # Allow .tflite for edge models
+edge_model_temp.h5  # Exclude temp files only
 
 # Data files
 *.csv
