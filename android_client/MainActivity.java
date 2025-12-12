@@ -17,7 +17,7 @@ import android.os.Handler;
 
 public class MainActivity extends AppCompatActivity {
     
-    private static final String SERVER_URL = "http://192.168.1.100:5000";  // Your server IP
+    private static final String SERVER_URL = "http://192.168.1.35:8888";  // Your server IP
     private static final String CHANNEL_ID = "traffic_alerts";
     
     private TextView statusText;
